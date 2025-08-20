@@ -34,5 +34,53 @@ fetchList dykker ned i dataen og finder den liste som brugeren trykkede på, ent
 
 ### updateView kræver et object
 1. updateView genererer en liste med items der indeholder navnet på listen samt et listitem for hver task i min "listeview". 
-2. Giver hver task en eventlistener der kan trække dem frem til manipulation med viewTask
-3.  
+1. Giver hver task en eventlistener der kan trække dem frem til manipulation med viewTask
+
+### viewTask
+1. Gemmer den normale footer til fordel for en der har følgende elementer:
+> 1. Taskens navn
+> 1. en delete knap der kalder en funktion til at slette TASKEN
+> 1. en edit knap der kalder en funktion til at edite TASKEN
+> 1. en knap der lukker dialogen og viser den normale igen
+> 1. En knap der kan toggle om hvorvidt tasken er færdig
+
+### Task manipulering section
+
+#### viewAddTaskDialog
+1. viser en error hvis en liste ikke er valgt
+1. viser en dialog med en input hvor man kan taste navnet
+1. viser en knap der kan gemme det nye navn med addTask
+1. viser en knap der annullerer og lukker dialogen
+
+#### viewEdit
+1. viser en dialog med taskens nuværende navn
+1. viser en knap der kan gemme det nye navn med updateTask
+1. viser en knap der annullerer og lukker dialogen
+
+#### viewDelete
+1. viser en dialog der spørger om man vil slette den med to knapper
+1. Knappen JA kalder funktionen deleteTask
+
+#### deleteTask
+1. sletter tasken fra dataen, lukker dialogen og viser den opdaterede liste ved at kalde updateView
+
+#### updateTask 
+1. opdaterer navnet på tasken og viser den opdaterede liste ved at kalde updateView
+
+### liste manipulering
+TODO: Gør det her færdigt
+
+#### viewAddList
+1. viser en dialog med en input hvor man kan taste navnet
+1. viser en knap der kan gemme det nye navn med addList
+1. viser en knap der annullerer og lukker dialogen
+
+#### viewDeleteList
+1. viser en dialog der spørger om man vil slette den med to knapper
+1. Knappen JA kalder funktionen deleteList
+1. Knappen nej lukker dialogen
+
+#### viewEditList
+1. viser en dialog med taskens nuværende navn
+1. viser en knap der kan gemme det nye navn med updateList
+1. viser en knap der annullerer og lukker dialogen
